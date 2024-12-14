@@ -10,7 +10,8 @@ this section will be for info on how to create custom form definitions for a mod
     not accidental typos, case mismatches (ApiKey vs apiKey or apikey) , or bad configuration parameters. 
 
     wouldn't it be nice, if there are multiple choices for a parameter, just let them CHOOSE from the list 
-    numbers in number fields, arrays built correctly, quotes where they need to be, no missing or extra {}, or missing commas
+    numbers in number fields, arrays built correctly, quotes where they need to be, no missing or extra {}, 
+    or missing commas
 
     wouldn't it be nice, if the process was the same for every module... however it was solved.
 
